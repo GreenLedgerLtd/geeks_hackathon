@@ -1,0 +1,79 @@
+{
+  "common": {
+    "appName": "GreenLedger",
+    "tagline": "Connecter les développeurs de projets verts avec les investisseurs",
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "submit": "Soumettre",
+    "back": "Retour",
+    "next": "Suivant",
+    "signIn": "Se connecter",
+    "signOut": "Se déconnecter",
+    "signUp": "S'inscrire"
+  },
+  "nav": {
+    "home": "Accueil",
+    "projects": "Projets",
+    "dashboard": "Tableau de bord",
+    "about": "À propos"
+  },
+  "home": {
+    "hero": {
+      "title": "Financez l'Avenir Vert",
+      "subtitle": "GreenLedger connecte les développeurs de projets durables avec des investisseurs à impact.",
+      "cta": "Commencer"
+    }
+  },
+  "header": {
+    "signIn": "Se connecter",
+    "getStarted": "Commencer",
+    "dashboard": "Tableau de bord",
+    "myAccount": "Mon compte"
+  },
+  "auth": {
+    "register": {
+      "title": "Créer votre compte",
+      "subtitle": "Rejoignez GreenLedger pour financer ou développer des projets verts",
+      "roleLabel": "Je suis...",
+      "roleDeveloper": "Développeur de projet",
+      "roleDeveloperDesc": "Je souhaite soumettre des projets verts pour financement",
+      "roleInvestor": "Investisseur",
+      "roleInvestorDesc": "Je souhaite découvrir et investir dans des projets verts",
+      "fullNameLabel": "Nom complet",
+      "fullNamePlaceholder": "Jean Dupont",
+      "organizationLabel": "Organisation (facultatif)",
+      "organizationPlaceholder": "Votre entreprise ou institution",
+      "emailLabel": "Adresse e-mail",
+      "emailPlaceholder": "vous@exemple.com",
+      "passwordLabel": "Mot de passe",
+      "passwordHint": "Minimum 8 caractères",
+      "submit": "Créer un compte",
+      "signinLink": "Vous avez déjà un compte ?",
+      "signinLinkAction": "Se connecter",
+      "checkEmail": "Vérifiez votre e-mail",
+      "checkEmailDesc": "Nous avons envoyé un lien de confirmation à votre adresse e-mail. Cliquez dessus pour activer votre compte.",
+      "errors": {
+        "emailInvalid": "Veuillez entrer une adresse e-mail valide",
+        "passwordShort": "Le mot de passe doit contenir au moins 8 caractères",
+        "fullNameShort": "Veuillez entrer votre nom complet",
+        "roleRequired": "Veuillez sélectionner un rôle"
+      }
+    },
+    "login": {
+      "title": "Bon retour",
+      "subtitle": "Connectez-vous à votre compte GreenLedger",
+      "emailLabel": "Adresse e-mail",
+      "emailPlaceholder": "vous@exemple.com",
+      "passwordLabel": "Mot de passe",
+      "submit": "Se connecter",
+      "registerLink": "Pas encore de compte ?",
+      "registerLinkAction": "S'inscrire",
+      "errors": {
+        "invalidCredentials": "Email ou mot de passe invalide",
+        "generic": "Une erreur est survenue. Veuillez réessayer."
+      }
+    }
+  }
+}

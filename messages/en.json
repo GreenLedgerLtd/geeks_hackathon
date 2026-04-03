@@ -1,0 +1,79 @@
+{
+  "common": {
+    "appName": "GreenLedger",
+    "tagline": "Connecting green project developers with investors",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "save": "Save",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "back": "Back",
+    "next": "Next",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "signUp": "Sign up"
+  },
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "dashboard": "Dashboard",
+    "about": "About"
+  },
+  "home": {
+    "hero": {
+      "title": "Fund the Future of Green",
+      "subtitle": "GreenLedger connects developers of sustainable projects with impact investors.",
+      "cta": "Get Started"
+    }
+  },
+  "header": {
+    "signIn": "Sign in",
+    "getStarted": "Get started",
+    "dashboard": "Dashboard",
+    "myAccount": "My account"
+  },
+  "auth": {
+    "register": {
+      "title": "Create your account",
+      "subtitle": "Join GreenLedger to fund or develop green projects",
+      "roleLabel": "I am a...",
+      "roleDeveloper": "Project developer",
+      "roleDeveloperDesc": "I want to submit green projects for funding",
+      "roleInvestor": "Investor",
+      "roleInvestorDesc": "I want to discover and invest in green projects",
+      "fullNameLabel": "Full name",
+      "fullNamePlaceholder": "Jane Smith",
+      "organizationLabel": "Organization (optional)",
+      "organizationPlaceholder": "Your company or institution",
+      "emailLabel": "Email address",
+      "emailPlaceholder": "you@example.com",
+      "passwordLabel": "Password",
+      "passwordHint": "Minimum 8 characters",
+      "submit": "Create account",
+      "signinLink": "Already have an account?",
+      "signinLinkAction": "Sign in",
+      "checkEmail": "Check your email",
+      "checkEmailDesc": "We sent a confirmation link to your email address. Click it to activate your account.",
+      "errors": {
+        "emailInvalid": "Please enter a valid email address",
+        "passwordShort": "Password must be at least 8 characters",
+        "fullNameShort": "Please enter your full name",
+        "roleRequired": "Please select a role"
+      }
+    },
+    "login": {
+      "title": "Welcome back",
+      "subtitle": "Sign in to your GreenLedger account",
+      "emailLabel": "Email address",
+      "emailPlaceholder": "you@example.com",
+      "passwordLabel": "Password",
+      "submit": "Sign in",
+      "registerLink": "Don't have an account?",
+      "registerLinkAction": "Sign up",
+      "errors": {
+        "invalidCredentials": "Invalid email or password",
+        "generic": "An error occurred. Please try again."
+      }
+    }
+  }
+}
